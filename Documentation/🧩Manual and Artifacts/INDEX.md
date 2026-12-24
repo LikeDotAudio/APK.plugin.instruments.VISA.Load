@@ -8,6 +8,7 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — INSTRUMENT.Load |
+| [INTERFACES.md](INTERFACES.md) | APK.plugin.instruments.VISA.Load — interfaces and deployment |
 | [SDK.md](SDK.md) | SDK — INSTRUMENT.Load |
 | [SMOKE.md](SMOKE.md) | Smoke test — INSTRUMENT.Load |
 | [SDK/](SDK/) | folder |
