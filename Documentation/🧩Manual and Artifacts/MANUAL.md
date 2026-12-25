@@ -68,4 +68,4 @@ The red NO BUS mark and the TEMPLATE mark show that the page sends nothing.
 
 - Only the 6060B has a `.komand` table. The other three models borrow it.
 - The 6060B is a single load, so channel commands have no effect beyond channel 1.
-- Commands that the manual does not show are retired, not deleted from history.
+- The library retires commands that the manual does not show. It does not delete them from the history.
